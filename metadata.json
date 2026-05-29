@@ -1,0 +1,6 @@
+{
+  "name": "Culinary Menu Flyer",
+  "description": "A beautifully designed 9-page vertical menu flyer optimized for mobile devices with live scannable QR link.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
